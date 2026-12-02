@@ -29,3 +29,9 @@ Toughest objection: "Why not just cover it with overtime?" Slide 5 answers it: t
 across two quarters, not a one-week spike, so the first phase plans staffing month by month.
 AI use: Anthropic. (2026) Claude Sonnet 5.5
 Training completed: November 5th, 2026
+
+**December 2nd, 2026 · Brand Standards Application in Tableau**
+Rebranded a public IMDb movie dashboard, then built a brief for Dana Ruiz, VP of Advertising Sales: which two or three genres should lead next year's ad pitch?
+[Tableau workbook](https://public.tableau.com/app/profile/manasi.varaiya/viz/DataPlusMovies2000-2023_17959743915510/DataMoviesIMDBDashboard?publish=yes)
+One thing I'd change: I would test my votes-per-movie calculation on a single movie before building any charts. My first version was inflated because the people-level rows repeated each movie's votes, and I had to rebuild the chart after fixing it.
+AI use: Claude checked my calculation logic and proofread my information panel and Design Overview text, December 2nd, 2026.
