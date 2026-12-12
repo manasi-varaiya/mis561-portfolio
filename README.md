@@ -3,7 +3,10 @@ Portfolio of projects from my Data Visualization course. This will include compl
 
 **Course Log**
 
-Initial E-Commerce Profitability Analysis, Develop a basic profitability set of dashboards and explain your design, [https://public.tableau.com/views/AdvancinginExcelandTableau-Pt1_17890975978240/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link], If i were doing this again I would have planned it earlier and spent more time cleaning it up.
+Initial E-Commerce Profitability Analysis
+Business question: Which one product subcategory should Southwest Office Solutions put on a margin recovery plan?
+Dashboard: [https://public.tableau.com/views/AdvancinginExcelandTableau-Pt1_17890975978240/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]
+What I'd change: I'd start earlier and leave time to sharpen the final chart, especially the margin axis and the emphasis on Tables.
 
 [https://public.tableau.com/views/BNAN_Retail_Order_Analysis_Pt_2_Varaiya_Manasi/AppliedChart?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link] This is the last assignment
 
